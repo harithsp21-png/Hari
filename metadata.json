@@ -1,0 +1,6 @@
+{
+  "name": "FEFO Med Tracker",
+  "description": "Medicine Expiry & FEFO Inventory Tracker with barcode scanning, batch expiry alerts, and LIFO undo stack.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
